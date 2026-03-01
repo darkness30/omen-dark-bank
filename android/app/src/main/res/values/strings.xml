@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Omen Dark BaaS</string>
+    <string name="title_activity_main">Omen Dark BaaS</string>
+    <string name="package_name">com.omendark.baas</string>
+    <string name="custom_url_scheme">com.omendark.baas</string>
+</resources>

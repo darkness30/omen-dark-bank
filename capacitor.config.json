@@ -1,0 +1,6 @@
+{
+  "appId": "com.omendark.baas",
+  "appName": "Omen Dark BaaS",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
